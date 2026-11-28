@@ -35,16 +35,16 @@ Description: ColecoVision emulator
  written in C++.
 
 Package: geardox
-Version: 0.0.2-1~ppa1~noble1
+Version: 0.0.3-1~ppa1~noble1
 Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
-Installed-Size: 11312
+Installed-Size: 11440
 Depends: libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
-Filename: pool/noble/main/geardox/geardox_0.0.2-1~ppa1~noble1_arm64.deb
-Size: 5541302
-MD5sum: 4f403c3046ace69776d34feb87383f38
-SHA1: 686dc754cb21e77084789817487482d7f182569a
-SHA256: 29c04fc54d5e2856831bef8b349f6293dbe6852c6b2de308b3bd0fd14a277945
+Filename: pool/noble/main/geardox/geardox_0.0.3-1~ppa1~noble1_arm64.deb
+Size: 5605968
+MD5sum: cea707a8d78802c3887d821a1d5b71fb
+SHA1: 57d513ee67c05e95eab15970a13a6af354dc596c
+SHA256: d313eb586a5e808e28dcc3b96340ab7a68b4be96c915d108c57ae2bcab9d27c3
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Geardox
@@ -128,10 +128,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 4824774
-MD5sum: a0c3e01538170c648a23d44ed9817437
-SHA1: f196252a55b5cc421c63eb9353e47c17359c08ae
-SHA256: ca7efaa70e149d433c0fc1c97ff230e9368f980a50165930e6dc65c07f4af8e8
+Size: 4824768
+MD5sum: 4fdfdf1a6a967f20abac07725d9a80db
+SHA1: 72f49d32c599982ac118a48aa8b11e0bd573a43d
+SHA256: b020812e06c69bc994dd9db59b980c1e6b69b9dce3f8aa130444e10debd45b4d
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 445110
-MD5sum: 5d9237f63a4483c7342257d93f1c6ea2
-SHA1: e77a12013f83496c2acd9b4899f0d8b172d5ae25
-SHA256: b8c9a9c9a3aa53cc716fdba8184af5ca7a03154237366cb475e4cab4a66ebbba
+Size: 445114
+MD5sum: 5ab5638d6ab1ef139a3697732605fb16
+SHA1: dc025efcaecf9b76d96a7e2f80c04d3aacba639f
+SHA256: 0374b058240dce07da70e7050fa0d30f85d9eae68fcc36828f6c09c1502a6740
 Section: libdevel
 Priority: optional
 Multi-Arch: same
