@@ -88,16 +88,16 @@ Description: Atari Lynx emulator
  written in C++.
 
 Package: gearsystem
-Version: 3.9.26-1~ppa1~resolute1
+Version: 3.9.27-1~ppa1~resolute1
 Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 4546
 Depends: libc6 (>= 2.43), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
-Filename: pool/resolute/main/gearsystem/gearsystem_3.9.26-1~ppa1~resolute1_arm64.deb
-Size: 1797186
-MD5sum: 47622636e37a98987513f2eb37e233ac
-SHA1: ecb06cf5e553002c96d74665f1c5b2574d0b1eb5
-SHA256: 60c48ccbdb50dd6d5ddcb5b7afb16d85379311747782435a463df7d70e5e1736
+Filename: pool/resolute/main/gearsystem/gearsystem_3.9.27-1~ppa1~resolute1_arm64.deb
+Size: 1801126
+MD5sum: e160e1f2254c314b0748cf7ee2877308
+SHA1: 3164522988cb94d3ca9c578251dd92668b29efdb
+SHA256: 6991675151e2542a1df52b3a63c34fb824d242bcc5bb6fe1149740085c9b8b51
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearsystem
