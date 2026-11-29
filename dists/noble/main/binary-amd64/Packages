@@ -70,16 +70,16 @@ Description: PC Engine / TurboGrafx-16 / SuperGrafx / CD-ROM² emulator
  SuperGrafx and CD-ROM² software.
 
 Package: gearlynx
-Version: 1.2.40-1~ppa1~noble1
+Version: 1.2.41-1~ppa1~noble1
 Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
-Installed-Size: 5246
+Installed-Size: 5250
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
-Filename: pool/noble/main/gearlynx/gearlynx_1.2.40-1~ppa1~noble1_amd64.deb
-Size: 2111202
-MD5sum: 531726af3a08040a6e2f4ee31d3f9d50
-SHA1: 081029d5f9c227616d659838b07990a699c88ce8
-SHA256: 70b77fd0b7854bc14de6602dc685048e6ec81adbb4eb32dfffd6441c5f2c793b
+Filename: pool/noble/main/gearlynx/gearlynx_1.2.41-1~ppa1~noble1_amd64.deb
+Size: 2113534
+MD5sum: c29dbea497aa48eeefc99aa494c10f65
+SHA1: ce4905538ec7b4cc21ea6b62fc0d0bf43694efed
+SHA256: b2323f8dd871d9ddb935a7285437e7a4c85fe6bf5e17eabb4f1540805d0a7fa0
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearlynx
@@ -128,10 +128,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 5181230
-MD5sum: 4c636bd2273fd32eaf493f2762b0e246
-SHA1: f9883dd132ad30721f0eeaf5a4df501ccf9926dd
-SHA256: 90d58dd72a65a3f8024110589a3bad40cf4bd95097204940c04a7d619b4d8707
+Size: 5181280
+MD5sum: 987176c6fd84e210b1c75021e9217e1c
+SHA1: 01cc3ff55c4f40fe76bf98f5cf0da70a93d49863
+SHA256: b9be3d9b97236731f689a67ceb9d25eb60dc8cb65ee9b10f2106ce194fafe54c
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 445094
-MD5sum: b2f08da1e4d3d562c31b6d6a0fb0f38a
-SHA1: eb773d7dd629f0f669b6448b27ddc3768132b82f
-SHA256: 835f3c7d99dbb944ba3644bf52f34f0c04f20ddabeb8a3da406a847f76dec736
+Size: 445118
+MD5sum: 628513ecd532918078bdc50d3f0ada74
+SHA1: a298537854a628fe57b1b80d479ad3d0d7940b9c
+SHA256: 739756a213b0452a3897d3486d5004cf9af2d15a9e0aea896fdf3f9b61257bca
 Section: libdevel
 Priority: optional
 Multi-Arch: same
