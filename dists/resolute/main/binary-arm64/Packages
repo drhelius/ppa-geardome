@@ -1,14 +1,14 @@
 Package: gearboy
-Version: 3.8.22-1~ppa1~resolute1
+Version: 3.8.23-1~ppa1~resolute1
 Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 3896
 Depends: libc6 (>= 2.43), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
-Filename: pool/resolute/main/gearboy/gearboy_3.8.22-1~ppa1~resolute1_arm64.deb
-Size: 1726280
-MD5sum: 3e54cba877d4e9d4d763dc2620d771f8
-SHA1: c28e7417f2f19759636854ca1acdba27a1e5a1b2
-SHA256: 8da55a4e71a2ddf9048bea74d30059a2e3e618e905389c4e256112009246f95d
+Filename: pool/resolute/main/gearboy/gearboy_3.8.23-1~ppa1~resolute1_arm64.deb
+Size: 1729280
+MD5sum: 6843562331a60f4ca2f472716bad2bb7
+SHA1: 84b3889218d83d9c94727ac39b65405f850a49ff
+SHA256: bc35892d4998a329f32ebb5a9781f4530049157576ca101ed678dd78fd52710f
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearboy
