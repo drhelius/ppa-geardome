@@ -88,16 +88,16 @@ Description: Atari Lynx emulator
  written in C++.
 
 Package: gearsystem
-Version: 3.9.26-1~ppa1~noble1
+Version: 3.9.27-1~ppa1~noble1
 Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
-Installed-Size: 4741
+Installed-Size: 4749
 Depends: libc6 (>= 2.38), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
-Filename: pool/noble/main/gearsystem/gearsystem_3.9.26-1~ppa1~noble1_amd64.deb
-Size: 1842978
-MD5sum: 25fcd1dd7ff9426bdf5d25a930586675
-SHA1: b66ede9e4e21529e62506fd55ce480fbdce8bfcc
-SHA256: 0bfb9d8a507677ac26e4465e30a030786d42a9a753937585fff62c36e124b3e3
+Filename: pool/noble/main/gearsystem/gearsystem_3.9.27-1~ppa1~noble1_amd64.deb
+Size: 1846790
+MD5sum: 86f0bf074d7a8894213759195315ef2a
+SHA1: 2799fdf6e115b6df897d66207cc8458b9039e71e
+SHA256: 4335ed1a548487c945a02cfe38a0be128b4744e4b51370a4b1369fd91e31a402
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearsystem
@@ -128,10 +128,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 5181232
-MD5sum: be2db3bc96913636204e859b84fe76ca
-SHA1: 6259bd2dbb40e0d1fd4337e624b0955655b2b749
-SHA256: 609bc7a70921f5f03717ec3b79d401c6b36a7a537bb1d9e928ed79e40c096e2c
+Size: 5181234
+MD5sum: e0473db93c3579b3c05a705c17f4b35c
+SHA1: 785b3dbe1ab440fb1ccebbc5c1070583fbbd31e8
+SHA256: 3f688114741496909d4c5af6e2b9d8f0417df8f08783e3401c7a1840d202bb6c
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 445104
-MD5sum: 0666158978cca798540ff6a20361265f
-SHA1: f5223cabfa2b34e74ea6839c7c6c089135a4107c
-SHA256: 373bfccfe62fc051623271a31916a7966fab1fa380209046fe8ae0d2a149031b
+Size: 445156
+MD5sum: b41ce7c0b545d8acd4b942b876bdc27b
+SHA1: 7468549491f15ad93056292011170ef1a41baeb6
+SHA256: b85c8b6e07ce416214b2c9bdff2abc23aebd3720f48645df3e6e9be8980a49f3
 Section: libdevel
 Priority: optional
 Multi-Arch: same
