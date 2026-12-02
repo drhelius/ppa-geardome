@@ -35,16 +35,16 @@ Description: ColecoVision emulator
  written in C++.
 
 Package: geardox
-Version: 0.0.3-1~ppa1~resolute1
+Version: 0.0.4-1~ppa1~resolute1
 Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
-Installed-Size: 11376
+Installed-Size: 11446
 Depends: libasound2t64 (>= 1.0.16), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
-Filename: pool/resolute/main/geardox/geardox_0.0.3-1~ppa1~resolute1_arm64.deb
-Size: 5553930
-MD5sum: 79b8ab2d2a891215fca637150f9f49f5
-SHA1: b056fbc024ea6b59af7da99131ab55605550e0e6
-SHA256: e406941488640b02fabad9d7da16b85af6af13103cc01e897b82e0b02e938493
+Filename: pool/resolute/main/geardox/geardox_0.0.4-1~ppa1~resolute1_arm64.deb
+Size: 5576634
+MD5sum: 24aa8b9e42f2f960f17b64481f99ce8a
+SHA1: 0a230315f1266f3abe6744f95cedf119136f1f1c
+SHA256: 02b9ea64b100423e34e1541b426d02b960be51578e1f7a30551149aa72d5d146
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Geardox
