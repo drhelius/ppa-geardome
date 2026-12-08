@@ -112,10 +112,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 9333
 Depends: libasound2t64 (>= 1.0.16), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
 Filename: pool/resolute/main/geartowns/geartowns_1.0.13-1~ppa1~resolute1_arm64.deb
-Size: 4417728
-MD5sum: c15e1c21b7c4c2fed173d00028d46059
-SHA1: e79f06b9390f08711fa841f32ce49d25a515a1b7
-SHA256: 9ff2919f3cced70a3333ea6141637141f0bf5cdcce32c2821b9c8af522af6105
+Size: 4417952
+MD5sum: 3b89dfb30e17fbc6a8cfb7ce9edc380e
+SHA1: 31ec99b0fca7ee3cbaf2dfe217435bfaed502e8d
+SHA256: ea9f99c47d68bce0625a9692b1efb741fe353c23267af404763acfa9d97b8975
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Geartowns
