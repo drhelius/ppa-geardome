@@ -5,10 +5,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 3832
 Depends: libc6 (>= 2.38), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
 Filename: pool/noble/main/gearboy/gearboy_3.8.23-1~ppa1~noble1_arm64.deb
-Size: 1734356
-MD5sum: c4521ca5466785b06ec0e3db5016f561
-SHA1: 0a3d5fe51ed290c4b84dc61b07f98540ea5caa95
-SHA256: 27cd367d6276249993855f0796bee4144cc29164c0352b6ee1af54606f21334b
+Size: 1734394
+MD5sum: 065bac8e06bc6e95ade62b3609b0d85b
+SHA1: b86bed18890e3e35c51f9432a47267b78fadefeb
+SHA256: b52d7f6982acb705ef3dc7ad8b7bb27d73bc0036eb1126b3a132724f3e73f94b
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearboy
@@ -129,9 +129,9 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_arm64.deb
 Size: 4824776
-MD5sum: 6ed0244ba93f201593e862de14642b5d
-SHA1: 776d1b4c28d0440a30c9db8dca1280fb1d314a01
-SHA256: 2b9dc443074c4d1f4cd21c88ba7eb1e528bbd701db3a7b7c8fc0be7c6a45a76b
+MD5sum: cda4f0019b1baada1f65f777fce72030
+SHA1: c5e5f4853e9d2fd892462e4d6d518a79cf488582
+SHA256: 36bf5470b4be4bbeead6f9a1582c621e55aa35db148b78c1f28d7364b86690ea
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 445108
-MD5sum: 7dd2ff624e43752d3940572d2f6442cf
-SHA1: 88ebc8fa7f7533e94bd9b69555369b211a35f56c
-SHA256: 7feb791dfb089545e6ed89ca1df9b13f791bcb7efe73e4ec1b5ae8f02f88acb9
+Size: 445164
+MD5sum: e3ae45bb9b91a887051966e7d1fca90d
+SHA1: bf305228be72740e83d35efca2971aea8689cc7e
+SHA256: c257a7c3bffafa49d0e1d7244c40bd6b9eb725d055869dee7e3cf99aaa2dcc4e
 Section: libdevel
 Priority: optional
 Multi-Arch: same
