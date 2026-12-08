@@ -5,10 +5,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 3896
 Depends: libc6 (>= 2.43), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
 Filename: pool/resolute/main/gearboy/gearboy_3.8.23-1~ppa1~resolute1_arm64.deb
-Size: 1729280
-MD5sum: 6843562331a60f4ca2f472716bad2bb7
-SHA1: 84b3889218d83d9c94727ac39b65405f850a49ff
-SHA256: bc35892d4998a329f32ebb5a9781f4530049157576ca101ed678dd78fd52710f
+Size: 1729252
+MD5sum: 5b18b37c4b8b2081dda52edd3e94c2e5
+SHA1: a171569bd777bc098cb8867fe5476c17c67073c8
+SHA256: b27b4d34f8ddba2721f48e36f68b91db11ff224e7318aa4ccd7aa4c03677b2f7
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearboy
