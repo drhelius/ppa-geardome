@@ -76,10 +76,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 4843
 Depends: libc6 (>= 2.38), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
 Filename: pool/noble/main/gearlynx/gearlynx_1.2.41-1~ppa1~noble1_arm64.deb
-Size: 2039768
-MD5sum: e3835304085b06854ca3a325d4e8322b
-SHA1: a48640ebdf099ab86acb728f8ae36fca3e79aa81
-SHA256: a1a5168307f642ba004025018ed0014f964efd6f6ae584804871ce75b9bd06e6
+Size: 2039796
+MD5sum: 85ba7aa37b707491e64e9ebfac81f733
+SHA1: 0c9395a38e93a38b807e51fb0ef0354c0f8db838
+SHA256: 04d10f84180ce18f047cc5545ed600eadd20845679eb7b24bb8e99b821941d25
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearlynx
@@ -128,10 +128,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 4824766
-MD5sum: 978ef260baa566e5c7e0dcc9d5cc0235
-SHA1: a380fddf62ee98967cdfae3c063873937ffa2cef
-SHA256: 6cac48e518e181a150e06c4fa8e77c506cb2014829d64328114e68678a2d7184
+Size: 4824764
+MD5sum: ec3733cb092bd80ffd076da6d956ef96
+SHA1: f47e935bcf8df6c233fb4740707fe3cf75374419
+SHA256: 45df7e7b97f0d9308b7f2c9de4c980da1d39fe2b9c1188ba65126c769b56ec1e
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 445130
-MD5sum: eee93bc22647b60c6d08ea0485623e5b
-SHA1: 160f0af44f77a77cae9ab943ccf8566820ef6b38
-SHA256: 70d555f95beb9738d78402bd92c353363f2db69ccf5ad65e9f2fe15e695cd8b7
+Size: 445128
+MD5sum: e3389d3cdfbca268e63051f6f087b895
+SHA1: d42aeb035a169e8cb171b52dc7c8f7b2f496d4db
+SHA256: 22707601e321693b8b3939154bd6f0215a4d4a1f22fea0b2a87b537c111b97c2
 Section: libdevel
 Priority: optional
 Multi-Arch: same

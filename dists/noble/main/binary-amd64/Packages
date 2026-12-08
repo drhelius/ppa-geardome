@@ -76,10 +76,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 5250
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
 Filename: pool/noble/main/gearlynx/gearlynx_1.2.41-1~ppa1~noble1_amd64.deb
-Size: 2113534
-MD5sum: c29dbea497aa48eeefc99aa494c10f65
-SHA1: ce4905538ec7b4cc21ea6b62fc0d0bf43694efed
-SHA256: b2323f8dd871d9ddb935a7285437e7a4c85fe6bf5e17eabb4f1540805d0a7fa0
+Size: 2113500
+MD5sum: dfb5f0275fbe6b9ddfd3291409f9d7fd
+SHA1: 68996bd505117943c575b400fe27c7e87f2d61a7
+SHA256: ce6ac2352fb25e35a6895dfd785d00209d1e007b3e426022db157769cc8d854d
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearlynx
@@ -128,10 +128,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 5181232
-MD5sum: 6b0d3737475a259ca2cbd0cfcb8fd9aa
-SHA1: 25f4673f39fbfd2a448d47abce2bca2760c050d8
-SHA256: 0ce9f0b7080c6fba6f953cd8a59eadbf668bfa503e7454510a105d4ee238f160
+Size: 5180962
+MD5sum: acbaa491f3790683578ca109d9732343
+SHA1: 9172a1acaaf3247e1c6b17094b6be694328b403f
+SHA256: 6774ac0922d0ae7d88713da47877a973adcc193554314a56a26b1192477e5242
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 445166
-MD5sum: c9eddbeae09cd32b4073e36afd504868
-SHA1: 6e93c7853f71bedd2459649f6ae761af537de824
-SHA256: 97497eacee1fd3022a0457b92e6cd10cbbdf30ebff36a425e4d5756d511083fc
+Size: 445216
+MD5sum: f54069259f32b903639626645cda8d3b
+SHA1: aa04302c8f615eb07d41b6e7ea4297a164860359
+SHA256: e378ed9aa1881f250ac79f788a558c746c95dda7f0d86ef25a28bd9d0540348f
 Section: libdevel
 Priority: optional
 Multi-Arch: same
