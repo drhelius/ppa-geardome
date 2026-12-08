@@ -94,10 +94,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 4482
 Depends: libc6 (>= 2.38), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
 Filename: pool/noble/main/gearsystem/gearsystem_3.9.27-1~ppa1~noble1_arm64.deb
-Size: 1794620
-MD5sum: aca7da69c6a818242f4b03e6e7560303
-SHA1: 393783ddf35427c9e1ab55bf4d01922fa41c0751
-SHA256: 3796e5fb24a9258f798f22c6b91bd62307359c15e2e6882e0efbb5b2a7077877
+Size: 1794572
+MD5sum: 863cfaa56f89ab663b3c0e39e82984b7
+SHA1: 25c8d853ccc878beb883d91e5dfc8dbb857db0f7
+SHA256: c34c52dd81a8c677680f3e0f4a338818fbd7c39a259d220ff20b44a511529579
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearsystem
@@ -128,10 +128,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 4824770
-MD5sum: bf463103680cb183082f78d6f403b151
-SHA1: aa93bea4a4df49d7773691484f82b49d52e0f855
-SHA256: 7dca014bbd327cffda07b20fbd6f9f40078fb2619c7417f1a90569963be01ffa
+Size: 4824776
+MD5sum: 6ed0244ba93f201593e862de14642b5d
+SHA1: 776d1b4c28d0440a30c9db8dca1280fb1d314a01
+SHA256: 2b9dc443074c4d1f4cd21c88ba7eb1e528bbd701db3a7b7c8fc0be7c6a45a76b
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 445066
-MD5sum: 105814988583f9c35389765bac620f92
-SHA1: ee0d1a05126760d2c484abe41a3449aa3972bd1b
-SHA256: eb6338a2daa3a22f1d3323541cd6ee8b8ef716f53ec944621c28a008c161344f
+Size: 445108
+MD5sum: 7dd2ff624e43752d3940572d2f6442cf
+SHA1: 88ebc8fa7f7533e94bd9b69555369b211a35f56c
+SHA256: 7feb791dfb089545e6ed89ca1df9b13f791bcb7efe73e4ec1b5ae8f02f88acb9
 Section: libdevel
 Priority: optional
 Multi-Arch: same
