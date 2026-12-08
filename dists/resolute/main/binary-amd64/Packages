@@ -94,10 +94,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 4853
 Depends: libc6 (>= 2.43), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
 Filename: pool/resolute/main/gearsystem/gearsystem_3.9.27-1~ppa1~resolute1_amd64.deb
-Size: 1853390
-MD5sum: a2108db7fedb0d484ca1d6da9c14f708
-SHA1: 48ff0351120f18dc81db8a7e0bed587f83c642a5
-SHA256: 235065614a75e5198e8a53b8a52cbdd920cbe00112616785714667399ecde17e
+Size: 1853498
+MD5sum: 420b0844dbf2699900baac6ad9db1d49
+SHA1: b4390acdda69d489bf560b0173da94b4cb958fd3
+SHA256: e622f2ce2c75de428fcf6e63993783c612631dc4a760f0a41f5db59dcaff530a
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearsystem
