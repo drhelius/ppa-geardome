@@ -358,6 +358,7 @@ jobs:
 
             # Generate Release file
             cd "dists/${DISTRO}"
+            rm -f Release Release.gpg InRelease
             apt-ftparchive \
               -o APT::FTPArchive::Release::Origin="Geardome" \
               -o APT::FTPArchive::Release::Label="Geardome" \
@@ -368,8 +369,7 @@ jobs:
               release . > ../Release.tmp
             mv ../Release.tmp Release
 
-            # Sign Release (remove old signatures first)
-            rm -f Release.gpg InRelease
+            # Sign Release
             gpg --batch --pinentry-mode loopback --default-key "${GPG_KEY_ID}" -abs -o Release.gpg Release
             gpg --batch --pinentry-mode loopback --default-key "${GPG_KEY_ID}" --clearsign -o InRelease Release
             cd ../..
