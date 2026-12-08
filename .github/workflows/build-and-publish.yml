@@ -358,7 +358,15 @@ jobs:
 
             # Generate Release file
             cd "dists/${DISTRO}"
-            apt-ftparchive release . > Release
+            apt-ftparchive \
+              -o APT::FTPArchive::Release::Origin="Geardome" \
+              -o APT::FTPArchive::Release::Label="Geardome" \
+              -o APT::FTPArchive::Release::Suite="${DISTRO}" \
+              -o APT::FTPArchive::Release::Codename="${DISTRO}" \
+              -o APT::FTPArchive::Release::Architectures="amd64 arm64" \
+              -o APT::FTPArchive::Release::Components="main" \
+              release . > ../Release.tmp
+            mv ../Release.tmp Release
 
             # Sign Release (remove old signatures first)
             rm -f Release.gpg InRelease
