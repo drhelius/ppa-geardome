@@ -41,10 +41,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 11767
 Depends: libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
 Filename: pool/noble/main/geardox/geardox_0.0.6-1~ppa1~noble1_arm64.deb
-Size: 5721296
-MD5sum: e28a021a65726b457b42ab5f1afc1f24
-SHA1: 88223ec458db028d9a8e0ddaa5c2e91592901c52
-SHA256: f220f435e901517c81067c63d631a2e2bef8af70292388779dad8058dfbfd1dd
+Size: 5721028
+MD5sum: f79501c08d5e0cdac00571d8a89d6e00
+SHA1: 02d10ec999a0267ac9bee5bbc297b71c37d053d6
+SHA256: a2e317faabcb9a9b0f3c96830e0ce1d13ca75c0fde57d7131e26621813e6cfcd
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Geardox
@@ -128,10 +128,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 4824774
-MD5sum: 1e702a9ec846d9c4d90308f7bd0e7bd2
-SHA1: 136f7cc0af90eb8c0cd44009b00fba81cab0d7ea
-SHA256: 68d31250f8e8443971a6de0148bfc72e0f39627c8c767312cdbb0a5b47938493
+Size: 4824770
+MD5sum: 64348f342e8a80fde38869e2e0df1cda
+SHA1: fa85eff1a64c3790c06a4c12e3bd3c73fec7c132
+SHA256: 363a5309f88228764bc6a90a80d904024f7b80aa353a501b27999dfb339c24af
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 445080
-MD5sum: d4141db90683956f0741faf63e59904f
-SHA1: 856b0bb106c1f332dab91111c71e5b397eff9e22
-SHA256: ab13904768cbdaab320e52d1b93b3ce86b6d777d963caee52ed3e45620975422
+Size: 445078
+MD5sum: 2e89a44131100733851a977035ce795f
+SHA1: 6c2f11b35c08a38f285be2b0ae2b3015c0e25f15
+SHA256: a1bf4f084602add9624b60a11321ff530297e93ef03458ad9cfc7d0caa234852
 Section: libdevel
 Priority: optional
 Multi-Arch: same
