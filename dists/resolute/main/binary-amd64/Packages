@@ -41,10 +41,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 12835
 Depends: libasound2t64 (>= 1.0.16), libc6 (>= 2.43), libgcc-s1 (>= 3.4), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
 Filename: pool/resolute/main/geardox/geardox_0.0.6-1~ppa1~resolute1_amd64.deb
-Size: 5839048
-MD5sum: 821eed45988147df28f09c2b91c742ff
-SHA1: 82a5edd2145655380fe1b17a65b7d55f81a7937f
-SHA256: d00a35bf7e4bd9c633ba1fcbdb16932648f5bbc2e84974ab3c9d7cede14fb22c
+Size: 5839026
+MD5sum: 8995f0d8c47b7682a4ad04d47e170845
+SHA1: c1f8fb6643b3ddb0cb3bf40f4adbcaca17a1fc86
+SHA256: e1bbea47a0f4bf8ad4d9e177fd237b2ce715ddfba505545edaf4a972d3b47875
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Geardox
