@@ -23,10 +23,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 4799
 Depends: libc6 (>= 2.38), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
 Filename: pool/noble/main/gearcoleco/gearcoleco_1.8.2-1~ppa1~noble1_arm64.deb
-Size: 1934004
-MD5sum: 0c7e04df5d7d6c6d401decb101b6f852
-SHA1: 061db47a755e61063a2c319922df604cbc440748
-SHA256: 9dc8e7fc1f2693c30803e620509bf05655889637b31aa97c8f2514e46ddeac47
+Size: 1933948
+MD5sum: 509d0a8b9ce4159c8e3e282503e4c7de
+SHA1: 8a1f1b886505f8588dc8e5989963f2000a901fef
+SHA256: cb1b813486b6383ab042b8d3bb73e1465b017ab830c46a3f607d086d2a99b65d
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearcoleco
@@ -128,10 +128,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 4824776
-MD5sum: cda4f0019b1baada1f65f777fce72030
-SHA1: c5e5f4853e9d2fd892462e4d6d518a79cf488582
-SHA256: 36bf5470b4be4bbeead6f9a1582c621e55aa35db148b78c1f28d7364b86690ea
+Size: 4824766
+MD5sum: 978ef260baa566e5c7e0dcc9d5cc0235
+SHA1: a380fddf62ee98967cdfae3c063873937ffa2cef
+SHA256: 6cac48e518e181a150e06c4fa8e77c506cb2014829d64328114e68678a2d7184
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 445164
-MD5sum: e3ae45bb9b91a887051966e7d1fca90d
-SHA1: bf305228be72740e83d35efca2971aea8689cc7e
-SHA256: c257a7c3bffafa49d0e1d7244c40bd6b9eb725d055869dee7e3cf99aaa2dcc4e
+Size: 445130
+MD5sum: eee93bc22647b60c6d08ea0485623e5b
+SHA1: 160f0af44f77a77cae9ab943ccf8566820ef6b38
+SHA256: 70d555f95beb9738d78402bd92c353363f2db69ccf5ad65e9f2fe15e695cd8b7
 Section: libdevel
 Priority: optional
 Multi-Arch: same
