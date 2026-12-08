@@ -58,10 +58,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 7142
 Depends: libc6 (>= 2.43), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
 Filename: pool/resolute/main/geargrafx/geargrafx_1.8.10-1~ppa1~resolute1_amd64.deb
-Size: 2319574
-MD5sum: 4ff3f3b5311c2f9939f8ec4f4ddb76eb
-SHA1: dc98f188fe699211304ed9b168442616638657ab
-SHA256: f02f12a1453dab92cc5d90ff86b702682416c4254453c812e59492414546c56c
+Size: 2319704
+MD5sum: f5dfd220c0a88c1927e5c88e6d4a0a61
+SHA1: 1c55551cc10acda1d727a2413ae1cf060f62e319
+SHA256: 299f409713b3b52618d6fdaec057e0eb6a56c80e3cc71c86c96e998b4f7d7c35
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Geargrafx
