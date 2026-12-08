@@ -58,10 +58,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 7106
 Depends: libc6 (>= 2.38), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
 Filename: pool/noble/main/geargrafx/geargrafx_1.8.10-1~ppa1~noble1_amd64.deb
-Size: 2330696
-MD5sum: be66345361676eddbdfed06bb2f1bf84
-SHA1: 2743d562266ac9f7df9c653ac276a4f8973cd15e
-SHA256: c468c03ef3e08cba22abe438a032f1ef60a9c0796e61129fac4748cf587120df
+Size: 2330660
+MD5sum: 5bfa7d678b41cf174930bd9925d66d18
+SHA1: fe8ea840bcffb8fd36578b23105cc52b6bb4b6fd
+SHA256: 19f8812b4672fb77362691b71699db35951a582c2ad0a3a84e76ad67bd4c8b03
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Geargrafx
@@ -128,10 +128,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 5180962
-MD5sum: acbaa491f3790683578ca109d9732343
-SHA1: 9172a1acaaf3247e1c6b17094b6be694328b403f
-SHA256: 6774ac0922d0ae7d88713da47877a973adcc193554314a56a26b1192477e5242
+Size: 5181042
+MD5sum: 7cb4675759a6888ebe656e8ab269656d
+SHA1: c1f5607fe822b99c5b6de6942cf680467e01ecbb
+SHA256: d16df08c27abf309850f560a5e86c4e5c91a2a19793e772de23c05c8a100c0a2
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 445216
-MD5sum: f54069259f32b903639626645cda8d3b
-SHA1: aa04302c8f615eb07d41b6e7ea4297a164860359
-SHA256: e378ed9aa1881f250ac79f788a558c746c95dda7f0d86ef25a28bd9d0540348f
+Size: 445374
+MD5sum: 22485af9a8fbf9a44c945bbd0b042f19
+SHA1: 270a6dfb88adcdf959fd6b230b76582d44b4951a
+SHA256: 8ec4841bc9d9138358d8f0a0e7f02493a2f72b42da33ef6561bcaa6cf5cc4c1f
 Section: libdevel
 Priority: optional
 Multi-Arch: same
