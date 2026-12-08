@@ -112,10 +112,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 10041
 Depends: libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
 Filename: pool/noble/main/geartowns/geartowns_1.0.13-1~ppa1~noble1_amd64.deb
-Size: 4551588
-MD5sum: 9234def722bb5ca7a75c66ad7a4d36b5
-SHA1: 85dd1453fd9a6a8d8a2d7535d440b66d5eafdd19
-SHA256: 0dece1fd510c7ed07bb499535473564342f8fa21c6ac34fffe95ca38cdd9fef4
+Size: 4551874
+MD5sum: 01e4fe4aff0792cb067f747f00e7a3dc
+SHA1: aedb10a6013c2586cee86871b94a8d24e8eb9d23
+SHA256: ecefad571b13b8724c39ce573a4aaf0da8c99a3c9e3650d4f7295bb05cb40529
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Geartowns
@@ -128,10 +128,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 5181042
-MD5sum: 7cb4675759a6888ebe656e8ab269656d
-SHA1: c1f5607fe822b99c5b6de6942cf680467e01ecbb
-SHA256: d16df08c27abf309850f560a5e86c4e5c91a2a19793e772de23c05c8a100c0a2
+Size: 5181232
+MD5sum: bbafa1bab8b122e6e1c1bbc405e9c1bc
+SHA1: e19411dd876ba4e53558a4f09ab7a714f19896d6
+SHA256: b3748d48be21bedc230ffa0061213a6964b02c51b8c70c5c7c1db504b4c19d95
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 445374
-MD5sum: 22485af9a8fbf9a44c945bbd0b042f19
-SHA1: 270a6dfb88adcdf959fd6b230b76582d44b4951a
-SHA256: 8ec4841bc9d9138358d8f0a0e7f02493a2f72b42da33ef6561bcaa6cf5cc4c1f
+Size: 445126
+MD5sum: a5b76ab4708ecdfc7d90736875bd384b
+SHA1: a18bee105c5e8e5b19a75a72d597b9047c236410
+SHA256: a3d3858685e26742959e650e926ed29047f6a9cdea5104b68b949f8b9aa4e408
 Section: libdevel
 Priority: optional
 Multi-Arch: same
