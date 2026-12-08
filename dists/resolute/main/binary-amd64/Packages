@@ -76,10 +76,10 @@ Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 5306
 Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.4), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
 Filename: pool/resolute/main/gearlynx/gearlynx_1.2.41-1~ppa1~resolute1_amd64.deb
-Size: 2114446
-MD5sum: ea539329849b5bb70d983e11d7c39ad1
-SHA1: 5526fcb372ddefcf648358372067af3ae0c55b35
-SHA256: 8f5b9fe86725953dcbde05ece878d9a2ba8a020f1bd73dafd32c1dee55534797
+Size: 2114550
+MD5sum: 155bf0eae00559a72e4898450d5ce6e1
+SHA1: 30922f62d087d027d40b16af1dbdf77620d4fc24
+SHA256: 82c2c76baabe6f3c81e16099fbcdb0479d8bc518cbb05bc4e9483da5fe990081
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearlynx
