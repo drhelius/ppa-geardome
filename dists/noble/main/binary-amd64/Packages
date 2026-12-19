@@ -17,16 +17,16 @@ Description: Game Boy / Game Boy Color emulator
  written in C++.
 
 Package: gearcoleco
-Version: 1.8.2-1~ppa1~noble1
+Version: 1.8.3-1~ppa1~noble1
 Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
-Installed-Size: 5061
+Installed-Size: 5399
 Depends: libc6 (>= 2.38), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
-Filename: pool/noble/main/gearcoleco/gearcoleco_1.8.2-1~ppa1~noble1_amd64.deb
-Size: 1989674
-MD5sum: d6ff8cc192d91aae8ccfb6211a4b8775
-SHA1: 40ae0d228fcc616f79d1aafbc075785df0678bf5
-SHA256: d15ca7b6d876dbd4fd9d34f655473f2470e104522956c0df8fe4c26bb6fcb445
+Filename: pool/noble/main/gearcoleco/gearcoleco_1.8.3-1~ppa1~noble1_amd64.deb
+Size: 2102038
+MD5sum: 6e93fad3d14752182a4f24a7d581fddf
+SHA1: 0e97982f37fb9e4be31b27f1ef4dcfddb8c5bf86
+SHA256: 319194133e0b823c9a57d33d22beeb0c51d61a8d61146bba9ff3cb3d9085da85
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearcoleco
@@ -128,10 +128,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 5181248
-MD5sum: 657df5c3521882e88e80832541c8ca6f
-SHA1: e8bac8688669824c35e06109f1be27441f1e674a
-SHA256: 890bd1f41a99b7a36cdad67ca98991534573d0e9a1c4405478ab34ad285a0ae7
+Size: 5181252
+MD5sum: 96eb8471b79b898d46d2e07841879576
+SHA1: 436b6c48a199a85bcb0b2fdd9759592faaeb51af
+SHA256: 164483bf6ed5f6d6708f0e8bd432e27add2dea957825cd164b6c0b8c07965e5c
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 444972
-MD5sum: f07d044f7338466639d53955c026db78
-SHA1: 2d7197dbc3224e8d8646e9897af98230a23eb098
-SHA256: b23ecea49b178a41a19be2e06a94d39b767169a1165747f353cccf2209417c72
+Size: 445330
+MD5sum: de90f5060ebf39914a40708ccb1e21a0
+SHA1: 7808856f07fdc249ca0302a300ce528a792c71bc
+SHA256: ff8a23b17bb1467c83159f7a0d25cf1031c9a97a49a96cc3e7d0dba44958d317
 Section: libdevel
 Priority: optional
 Multi-Arch: same
