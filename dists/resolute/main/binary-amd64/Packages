@@ -52,16 +52,16 @@ Description: MS-DOS PC/AT emulator
  Geardox is a cross-platform emulator for MS-DOS PC software.
 
 Package: geargrafx
-Version: 1.8.10-1~ppa1~resolute1
+Version: 1.8.11-1~ppa1~resolute1
 Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
-Installed-Size: 7142
+Installed-Size: 8249
 Depends: libc6 (>= 2.43), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
-Filename: pool/resolute/main/geargrafx/geargrafx_1.8.10-1~ppa1~resolute1_amd64.deb
-Size: 2319704
-MD5sum: f5dfd220c0a88c1927e5c88e6d4a0a61
-SHA1: 1c55551cc10acda1d727a2413ae1cf060f62e319
-SHA256: 299f409713b3b52618d6fdaec057e0eb6a56c80e3cc71c86c96e998b4f7d7c35
+Filename: pool/resolute/main/geargrafx/geargrafx_1.8.11-1~ppa1~resolute1_amd64.deb
+Size: 2729778
+MD5sum: 23c9dae49a62fa83a5816e76924fabbc
+SHA1: 5428a2f9fca7091223b28e0c8d68e7ca299c08d5
+SHA256: 0e5d8f316fd07236e4f34f51ef40a874a1474524667e38fe8504dc8fcb1d3fd6
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Geargrafx
