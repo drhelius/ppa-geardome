@@ -106,16 +106,16 @@ Description: Sega Master System / Game Gear / SG-1000 emulator
  Game Gear / SG-1000 emulator written in C++.
 
 Package: geartowns
-Version: 1.0.13-1~ppa1~noble1
+Version: 1.0.14-1~ppa1~noble1
 Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
-Installed-Size: 10041
+Installed-Size: 11100
 Depends: libasound2t64 (>= 1.0.16), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
-Filename: pool/noble/main/geartowns/geartowns_1.0.13-1~ppa1~noble1_amd64.deb
-Size: 4551874
-MD5sum: 01e4fe4aff0792cb067f747f00e7a3dc
-SHA1: aedb10a6013c2586cee86871b94a8d24e8eb9d23
-SHA256: ecefad571b13b8724c39ce573a4aaf0da8c99a3c9e3650d4f7295bb05cb40529
+Filename: pool/noble/main/geartowns/geartowns_1.0.14-1~ppa1~noble1_amd64.deb
+Size: 4960682
+MD5sum: 810d369b30610c30b4d6f40f74a11ab0
+SHA1: 1fb0049398309d42ade9448bb998e9798a8723a4
+SHA256: 65b68b853791fef90e8d1859f368c64893181c69803885174a125ff4397725b9
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Geartowns
@@ -128,10 +128,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 5181060
-MD5sum: 9e54fda3e7fa86ded9c2f0bf2e699fa1
-SHA1: 3b6601bfe6d2c1e5da8c8a4ca7fb7c44b75539cd
-SHA256: 888c06185101433a2119f600f30a6adae731b9b9164ef1e7fdd51d02ce2614ba
+Size: 5181232
+MD5sum: 8ea2a914fefaa7468d463e62c50d84c8
+SHA1: 3a8dd85caee1aabbd7812028d58f256f240c5617
+SHA256: ce78c60932e85382920afe18a2e7114cbb5bbf7794f04d0bbe61ad29a86aaa56
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 445138
-MD5sum: f6333de0df7d8c5f246675c956528e25
-SHA1: 2a44c34d858be3b40a0f341df4a2f3039b98fed3
-SHA256: 00b11fa2a85d6668387a89a4ee0a18126146e6992f01b2e90222bd55542987cd
+Size: 445124
+MD5sum: 482fdbea13236b2ebbc00579fab588bd
+SHA1: 28f99143c2c8931290eb34341bd5aa1594e3830e
+SHA256: 1c1e373354510888cb92dcfaecbba6432c508c0f0032bdf64c61e614b0ceb6d3
 Section: libdevel
 Priority: optional
 Multi-Arch: same
