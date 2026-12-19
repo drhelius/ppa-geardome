@@ -70,16 +70,16 @@ Description: PC Engine / TurboGrafx-16 / SuperGrafx / CD-ROM² emulator
  SuperGrafx and CD-ROM² software.
 
 Package: gearlynx
-Version: 1.2.41-1~ppa1~resolute1
+Version: 1.2.42-1~ppa1~resolute1
 Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
-Installed-Size: 5306
+Installed-Size: 5836
 Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.4), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
-Filename: pool/resolute/main/gearlynx/gearlynx_1.2.41-1~ppa1~resolute1_amd64.deb
-Size: 2114550
-MD5sum: 155bf0eae00559a72e4898450d5ce6e1
-SHA1: 30922f62d087d027d40b16af1dbdf77620d4fc24
-SHA256: 82c2c76baabe6f3c81e16099fbcdb0479d8bc518cbb05bc4e9483da5fe990081
+Filename: pool/resolute/main/gearlynx/gearlynx_1.2.42-1~ppa1~resolute1_amd64.deb
+Size: 2331726
+MD5sum: d69f61a3498eca13098164e912e30a66
+SHA1: 9887b99d2cc2cce86989c77e2f09c0af8940f450
+SHA256: 21844b37179e456ef8aa981c2d4f36b7e81bf59a935e83ec05fa0fc2b1bdbddb
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearlynx
