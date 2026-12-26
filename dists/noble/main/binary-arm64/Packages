@@ -52,16 +52,16 @@ Description: MS-DOS PC/AT emulator
  Geardox is a cross-platform emulator for MS-DOS PC software.
 
 Package: geargrafx
-Version: 1.8.11-1~ppa1~noble1
+Version: 1.9.0-1~ppa1~noble1
 Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
-Installed-Size: 6874
+Installed-Size: 5981
 Depends: libc6 (>= 2.38), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
-Filename: pool/noble/main/geargrafx/geargrafx_1.8.11-1~ppa1~noble1_arm64.deb
-Size: 2552144
-MD5sum: ad4bb2343ea9adedcaaa2ec26e5ad213
-SHA1: fc81bc56b025feda64a006817995248c91818f93
-SHA256: 345711ad3a012b916439948de44ea05ce117bf1a7a47a4365115dc712f431253
+Filename: pool/noble/main/geargrafx/geargrafx_1.9.0-1~ppa1~noble1_arm64.deb
+Size: 2350154
+MD5sum: 8f4c7094478508459d7668fe9f619886
+SHA1: 85c9bbe30bb16bd7c4a1c2d213be11a258bd4417
+SHA256: 5d08be64953b0758c8e83a518b0573c3c1ffe6c0c2c1c1fe7c55ba19a6ff8a5e
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Geargrafx
@@ -128,10 +128,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 4824948
-MD5sum: f082cbd5b612522ea9f83f3ab733564e
-SHA1: d87787ee6cf41ca4ab3333dd0cfabc563820e6cf
-SHA256: 37ad801feb1fb14fd3b52753e63983ac13a11b305e2130bbe85d6cc93a6b1aa2
+Size: 4824996
+MD5sum: 19a161a6da924b755338d0a2b70af40d
+SHA1: b7f186b412758e623617fafee2199190bb49992e
+SHA256: ec99c1eb1863aa89bf24e7b1f3981b044ce3881cc982c39c3fe0f0cd47a3f5b8
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 445144
-MD5sum: 3739450738bd6cb445d04c472314e078
-SHA1: 9101bfd8ef69f38a58aaf9979be9161d90517ec7
-SHA256: 7a10327757555c85dca43827673e481cd4ab3d8f964c867bf7292df5fe7a9d47
+Size: 445026
+MD5sum: 4094c8df4ea0b4f9b5350f4ef9e056bb
+SHA1: ee318cfd374941fa1682a8a531f238ef81997788
+SHA256: feae995a4538f18848d39b93f966bfdb0dd0e204f3e7e0d09700a600d4db125e
 Section: libdevel
 Priority: optional
 Multi-Arch: same
