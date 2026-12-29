@@ -70,16 +70,16 @@ Description: PC Engine / TurboGrafx-16 / SuperGrafx / CD-ROM² emulator
  SuperGrafx and CD-ROM² software.
 
 Package: gearlynx
-Version: 1.2.42-1~ppa1~noble1
+Version: 1.2.43-1~ppa1~noble1
 Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
-Installed-Size: 5724
+Installed-Size: 5748
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
-Filename: pool/noble/main/gearlynx/gearlynx_1.2.42-1~ppa1~noble1_amd64.deb
-Size: 2315234
-MD5sum: 104b60befa5fd0c1fd43e9bd0a8195bd
-SHA1: 0fa8ff0d91c456ab886158ffb5d598b46052d2a9
-SHA256: a6217475158364a784a5ee54ed74b5631fa5499086869191e67c689cca65ce59
+Filename: pool/noble/main/gearlynx/gearlynx_1.2.43-1~ppa1~noble1_amd64.deb
+Size: 2325794
+MD5sum: b38af744f8c80143310b87098d34adfa
+SHA1: c94e21c915245d4ea8e37c9cf738bc91d9042c78
+SHA256: 358c82182289d2e0d5035822fec8a72ca581aeadf419af6ae880705ece8dfc34
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearlynx
@@ -128,10 +128,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 5181034
-MD5sum: 32abe507cc5538963fc481b8e9f7c455
-SHA1: 7d164dca2a9c4c5cb17bf0694a985a303cfb24ee
-SHA256: 8816becf7bffee6e5ea99db08145e80b3042d0856868993ca2071151aca55fb6
+Size: 5181000
+MD5sum: 70298a7da82a301679a79bf22e3e6ff1
+SHA1: 595a07483718fd41f1e32517000786bac899e110
+SHA256: 66edfd759970702d33a22336c0843548c4ce50d5abf7d5c47c64bade7f5ce97f
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_amd64.deb
-Size: 445178
-MD5sum: d68945e5138568e9dcd2cbf18ce80c85
-SHA1: 49d430c3efc1f8d09c14a77ee6a405c88df9ccbd
-SHA256: 24d1d60ad6457dacd6b48be8af83db1f602913c74a250f192c89c4600428ce22
+Size: 445078
+MD5sum: b1dc64a632e87a8785be70862f6321a5
+SHA1: 8a4501a1ea3ddf8f29a72169f045ac02a0c96006
+SHA256: a2cc96bbef499bef09644c5b9e1eb4754d1d2dbf0fd2c7d3c81033e00866a058
 Section: libdevel
 Priority: optional
 Multi-Arch: same
