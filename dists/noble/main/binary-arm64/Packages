@@ -1,14 +1,14 @@
 Package: gearboy
-Version: 3.8.24-1~ppa1~noble1
+Version: 3.8.25-1~ppa1~noble1
 Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 3971
 Depends: libc6 (>= 2.38), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
-Filename: pool/noble/main/gearboy/gearboy_3.8.24-1~ppa1~noble1_arm64.deb
-Size: 1802506
-MD5sum: f6f03692b973cd55451a9b05961c8875
-SHA1: 2ee8753c03b3889643872122c063406537ac3b94
-SHA256: 4c3f827cb07199e6fea63b2eca9b22a1929d072b00cf3302bbd00c79ce16d952
+Filename: pool/noble/main/gearboy/gearboy_3.8.25-1~ppa1~noble1_arm64.deb
+Size: 1810328
+MD5sum: 356fde0bc017aed0eb2d94d58bc2296a
+SHA1: e07c63e0d04919eb0f0a56f7e3ec8cb66063ee26
+SHA256: 7595eb8c32a65a5de5f8274a7d46c67679553d58256c8d06caa36a8d84a1175b
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearboy
@@ -128,10 +128,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 4824990
-MD5sum: 60cab168075bc3b359345cd8e3d960d1
-SHA1: a1f53879050afdcee168931baeacdeb53eda5513
-SHA256: 244fd97636d3ece2a89ce58294840d4ff9f01120fa47fe21b896b56119908c3b
+Size: 4824956
+MD5sum: ced47828b3a722f3abbfc4db6d74ee83
+SHA1: ab42a730cfa6a7fde267c78675bdc231392434e0
+SHA256: 1a917ffc33ddf73a4dc1aefba7fd32a066f3062195c688ebf7220a8339c6f9bc
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 445124
-MD5sum: 4230abab65884006aa7e85ec8bf5118e
-SHA1: 7c83cc72927573135b5d6fe2e495a0c86986674c
-SHA256: 2a1f392a0b282e12f3dbf7a472a4f719a50150631467bcf9a00d9706f368218e
+Size: 445066
+MD5sum: b645bd4397dd8353ed7dbd530eaabb49
+SHA1: 5153601ab836930cc10d42765974355cff124e6f
+SHA256: 398574b7616966f314bd342ac9e425945570dba896a4ed20b939b0e85ec29362
 Section: libdevel
 Priority: optional
 Multi-Arch: same
