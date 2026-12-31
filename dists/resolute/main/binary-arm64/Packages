@@ -106,16 +106,16 @@ Description: Sega Master System / Game Gear / SG-1000 emulator
  Game Gear / SG-1000 emulator written in C++.
 
 Package: geartowns
-Version: 1.0.16-1~ppa1~resolute1
+Version: 1.0.17-1~ppa1~resolute1
 Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Installed-Size: 10496
 Depends: libasound2t64 (>= 1.0.16), libc6 (>= 2.43), libgcc-s1 (>= 3.0), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
-Filename: pool/resolute/main/geartowns/geartowns_1.0.16-1~ppa1~resolute1_arm64.deb
-Size: 5030910
-MD5sum: e2ea20bd3898346a03fcb9b7313e4c1b
-SHA1: 93ac02836de2b9a92fbe1662cfb58e8fa48c947f
-SHA256: aba045281ffac12654e64f8968f96390f0e1fe9613a2b88b149c261b5bc96f08
+Filename: pool/resolute/main/geartowns/geartowns_1.0.17-1~ppa1~resolute1_arm64.deb
+Size: 5034034
+MD5sum: ec8dad86fe59836a6a0b85e3156bb081
+SHA1: 687f24816207f98cda27453b90b48f842c60dde2
+SHA256: 43f748077f383e7979b394da3f289c31c0d55a64fbd653d62cadcc9451f4db54
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Geartowns
