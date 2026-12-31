@@ -17,16 +17,16 @@ Description: Game Boy / Game Boy Color emulator
  written in C++.
 
 Package: gearcoleco
-Version: 1.8.3-1~ppa1~resolute1
+Version: 1.8.4-1~ppa1~resolute1
 Architecture: amd64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
-Installed-Size: 5467
+Installed-Size: 5511
 Depends: libc6 (>= 2.43), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1)
-Filename: pool/resolute/main/gearcoleco/gearcoleco_1.8.3-1~ppa1~resolute1_amd64.deb
-Size: 2119272
-MD5sum: 8e6ebb429f708de15443691c2c8eba89
-SHA1: 0ee7a91e8bb5d6594076238f02a44980739eda0b
-SHA256: 8c614b6f196dc9fc80706f173cdd27bf731cd29406720e1dc93888c6d3e0fc04
+Filename: pool/resolute/main/gearcoleco/gearcoleco_1.8.4-1~ppa1~resolute1_amd64.deb
+Size: 2137798
+MD5sum: a1558886af80e83e65fb42029cdbda14
+SHA1: cf4effdd48831a11838e881f5b82c966de4bc80e
+SHA256: 338d59d5b55c9084253ad4616859f47593bb7d925670f4a0193aadb1942a242c
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearcoleco
