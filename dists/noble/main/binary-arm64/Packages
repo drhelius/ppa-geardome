@@ -70,16 +70,16 @@ Description: PC Engine / TurboGrafx-16 / SuperGrafx / CD-ROM² emulator
  SuperGrafx and CD-ROM² software.
 
 Package: gearlynx
-Version: 1.2.43-1~ppa1~noble1
+Version: 1.2.44-1~ppa1~noble1
 Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
-Installed-Size: 5109
+Installed-Size: 5621
 Depends: libc6 (>= 2.38), libsdl3-0 (>= 3.4.10-1~ppa1~noble1), libstdc++6 (>= 13.1)
-Filename: pool/noble/main/gearlynx/gearlynx_1.2.43-1~ppa1~noble1_arm64.deb
-Size: 2218262
-MD5sum: e6eb39b6dd919498003ad6753abf86fa
-SHA1: f44b89fb91d62515a04159d2a96d9bcbb308a34d
-SHA256: 27351decff7f68516b336030e2bdacef061f931804acd2562a12e376fa1858ee
+Filename: pool/noble/main/gearlynx/gearlynx_1.2.44-1~ppa1~noble1_arm64.deb
+Size: 2347356
+MD5sum: 488980681d6c6fe0e390f4b52cc73f16
+SHA1: eeba3c7c4f043ac321f7690aa28910afcebd1abf
+SHA256: 0639e37af16f41c787c21781131975588f52ea8edc027508e4882e5214252774
 Section: games
 Priority: optional
 Homepage: https://github.com/drhelius/Gearlynx
@@ -128,10 +128,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libc6, libasound2t64, libpulse0, libpipewire-0.3-0t64
 Filename: pool/noble/main/libsdl3/libsdl3-0_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 4824984
-MD5sum: a1b1ca0ee0047170a2c897006c9031a1
-SHA1: ffd8d1c6e5f4b1faac9f52dc721c2bb0aea2dba1
-SHA256: 320c4c1d4ec9b17d99685cd64e29b00463b11dab949877504c2c407f9a021037
+Size: 4824982
+MD5sum: cd4946b46d34d5fdaaa3316add8ca678
+SHA1: 25b930e1d25a17770493bf2c45eba9761b56dba0
+SHA256: 2b68b5dab5f0008c97a9d85ead80532c8b0bb63f95cba6235cbdc52488fc3c05
 Section: libs
 Priority: optional
 Multi-Arch: same
@@ -144,10 +144,10 @@ Architecture: arm64
 Maintainer: Nacho Sanchez <863613+drhelius@users.noreply.github.com>
 Depends: libsdl3-0 (= 3.4.10-1~ppa1~noble1), pkgconf
 Filename: pool/noble/main/libsdl3/libsdl3-dev_3.4.10-1~ppa1~noble1_arm64.deb
-Size: 445104
-MD5sum: 2a33b6ee5d4cfbf6c9a163f82a388a18
-SHA1: 54f447a066cefbe539eb8e15a60239565c21e266
-SHA256: 38b47466d786b64c22dd4b118460fe0e028cb9f135f01470b081853c2f400566
+Size: 445070
+MD5sum: 9acc9a0a9d37d38f3c0dc42cc5beb4c3
+SHA1: c474a40c4685a44561dda4953f6a45f0d56bbd53
+SHA256: d74097a371a4110fe2c768e2f58dc572846d0986847859b8f645a60d5482f73e
 Section: libdevel
 Priority: optional
 Multi-Arch: same
